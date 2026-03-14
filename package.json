@@ -1,0 +1,16 @@
+{
+  "name": "antigravity-windows-mcp",
+  "version": "0.1.0",
+  "description": "Windows-first MCP bridge that lets Claude Code delegate work to Antigravity IDE sessions.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node ./src/server.js",
+    "lint:syntax": "node --check ./src/server.js",
+    "smoke": "powershell -NoProfile -Command \"$env:ANTIGRAVITY_SKIP_START='1'; node ./src/server.js\""
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "zod": "^4.3.6"
+  }
+}
